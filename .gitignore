@@ -1,0 +1,40 @@
+# Node.js 依赖
+node_modules/
+.pnpm-store/
+
+# 构建产物
+dist/
+dist-ssr/
+build/
+*.local
+
+# 日志
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Python（这个项目也有 Back_end 目录）
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 数据库
+*.sqlite3
+*.db
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# 编辑器临时文件
+*.swp
+*.swo
